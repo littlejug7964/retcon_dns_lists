@@ -1,0 +1,18 @@
+{
+  "format": "retcon-dns-presets",
+  "version": 1,
+  "presets": [
+    {
+      "name": "zwei.moe (legacy)",
+      "description": "Public server based on the dwc_server_emulator (altwfc). Supports NDS-Constraint.",
+      "url": "https://raw.githubusercontent.com/littlejug7964/retcon_dns_lists/refs/heads/main/zwei.moe.csv",
+      "interval_min": 360
+    },
+    {
+      "name": "zwei.moe (development)",
+      "description": "Public development server. Supports NDS-Constraint.",
+      "url": "https://github.com/littlejug7964/retcon_dns_lists/edit/main/zwei.moe-proxytest.csv"
+      "interval_min": 15
+    }
+  ]
+}
