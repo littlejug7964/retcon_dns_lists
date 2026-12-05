@@ -11,7 +11,7 @@
     {
       "name": "zwei.moe (development)",
       "description": "Public development server. Supports NDS-Constraint.",
-      "url": "https://github.com/littlejug7964/retcon_dns_lists/edit/main/zwei.moe-proxytest.csv"
+      "url": "https://raw.githubusercontent.com/littlejug7964/retcon_dns_lists/refs/heads/main/zwei.moe-proxytest.csv",
       "interval_min": 15
     }
   ]
